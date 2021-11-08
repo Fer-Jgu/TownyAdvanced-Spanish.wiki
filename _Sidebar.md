@@ -1,5 +1,5 @@
 ## Towny Advanced
-- [**Home**](https://github.com/TownyAdvanced/Towny/wiki)
+- [**Home**](https://github.com/Fer-Jgu/TownyAdvanced-Spanish/wiki)
 - [**FAQ**](https://github.com/TownyAdvanced/Towny/wiki/Frequently-Asked-Questions)
 - [**How Towny Works**](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works) - Comprehensive guide for admins & players.
 - [**Video Tutorials**](https://townyadvanced.github.io/tutorials.html) - Watch and learn with Major Graft.
