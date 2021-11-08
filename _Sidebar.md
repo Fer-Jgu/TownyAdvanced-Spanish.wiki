@@ -3,7 +3,7 @@
 - [**FAQ**](https://github.com/Fer-Jgu/TownyAdvanced-Spanish/wiki/FAQ)
 - [**How Towny Works**](https://github.com/Fer-Jgu/TownyAdvanced-Spanish/wiki/How-Towny-Works) - Comprehensive guide for admins & players.
 - [**Video Tutorials**](https://townyadvanced.github.io/tutorials.html) - Watch and learn with Major Graft.
-- [**TownyAPI**](https://github.com/TownyAdvanced/Towny/wiki/TownyAPI) - Guide for plugin developers.
+- [**TownyAPI**](https://github.com/Fer-Jgu/TownyAdvanced-Spanish/wiki/TownyAPI) - Guide for plugin developers.
 - [**Discord**](https://discord.gg/gnpVs5m) - Get involved with other Towny Admins, Plugin Developers, Testers. Support, General Discussion welcome.
 
 ---
