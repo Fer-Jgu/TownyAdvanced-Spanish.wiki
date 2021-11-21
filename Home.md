@@ -1,3 +1,5 @@
+Este es un proyecto de traducción de la [Wiki original de Towny](https://github.com/TownyAdvanced/Towny/wiki) (en inglés), por lo que apenas está en desarrollo y cualquier contribución a la traducción es bien recibida :)
+
 Towny es un plugin para servidores de Minecraft Bukkit con mods. El plugin por sí mismo es un administrador para jerarquías de Residente-Ciudad-Nacion, así como para un sistema de permisos por bloque similar a un sistema de protección cuadricular. Cada ciudad tiene un alcalde, mientras que las naciones tienen un rey. Tanto las ciudades como las naciones tienen asistentes propios para ayudar a administrar a sus miembros. Los jugadores pueden comprar tierras de la ciudad como una alternativa de impuesto definido por el alcalde. El jugador puede permitir construir en su terreno a amigos exterenos a su town, incluso cuando la gente de su propia town no pueda construir, si así lo desea.
 
 
