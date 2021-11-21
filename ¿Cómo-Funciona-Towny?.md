@@ -1,4 +1,6 @@
-Use this page to learn how Towny works, how various settings affect the gameplay, what you can do to customize Towny to your liking.
+Usa esta página para aprender cómo funciona Towny, cómo varios ajustes afectan la jugabilidad, qué puedes hacer para personalizar Towny a tu gusto.
+
+> **Texto original: **Use this page to learn how Towny works, how various settings affect the gameplay, what you can do to customize Towny to your liking.
 
 -   [The Hierarchy](#the-hierarchy)
     -   [Nomads](#nomads)
